@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "skills": {
+    "ai-engineer": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/ai-engineer/SKILL.md",
+      "computedHash": "ed7c1d2ce5873555daf873b788a9e81d286e280ee8c62235d610d35be7432eec"
+    },
+    "develop": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/develop/SKILL.md",
+      "computedHash": "a8c1ba0b339642185eaeb78af82a562c22ee92cb3dde10055957eea94027dfdc"
+    },
+    "devops-engineer": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/devops-engineer/SKILL.md",
+      "computedHash": "eadc6ca038554428081e225fe5c70731c06c218ce74a81b1003fd8e55ee636cb"
+    },
+    "discovery": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/discovery/SKILL.md",
+      "computedHash": "e14c299b09cb27fe8e5796f3e85cffcaf8865ba57416b03b657f306541a2cbd4"
+    },
+    "domain-contract-designer": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/domain-contract-designer/SKILL.md",
+      "computedHash": "025283947b0a844aca317c33f7ae0537b677a732269269a9925371af305d56cf"
+    },
+    "improve": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/improve/SKILL.md",
+      "computedHash": "624376e90d297ff39b73024115d505ae11b08e488d6ab4237a7f7ae86627dd3d"
+    },
+    "orchestrator": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/orchestrator/SKILL.md",
+      "computedHash": "24676e1c42b4d43bc34d25d7c0906596f5dc88751c4fc83f3f203c5609dcf692"
+    },
+    "planning": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/planning/SKILL.md",
+      "computedHash": "fdef2a152ea182d88a5ea5f0eda3454747f667fd7910cab2fc13c9a3f4f150f2"
+    },
+    "process-improver": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/process-improver/SKILL.md",
+      "computedHash": "b8868bea260d5319558ce284d8639c3d86d7fc768cb52002d5270768130ab7c2"
+    },
+    "requirements-engineering": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/requirements-engineering/SKILL.md",
+      "computedHash": "60b9584d88008c82687b38eb12b13d27ca15c6ef1fae5832c09e92050172cd92"
+    },
+    "review": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/review/SKILL.md",
+      "computedHash": "5ee52c39eeda867e6bc3e854ff077e3f24c287ac5339ec887f2aa5e79d12edce"
+    },
+    "rust-backend-engineer": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/rust-backend-engineer/SKILL.md",
+      "computedHash": "9ff489de513cdfaf5588cdb3ce200c4324ad4110895ee6ffd6be1898003dc038"
+    },
+    "skill-orchestrator": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/skill-orchestrator/SKILL.md",
+      "computedHash": "b4f2bf22b19dcc317c108a675b6cc80ef9311f2a75b69139d836f17fa87bed6d"
+    },
+    "software-engineer-backend": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/software-engineer-backend/SKILL.md",
+      "computedHash": "9cec77a45f5ca2802461bb16ab1cc6383d8b898927a91bbda09c93d896e17c6d"
+    },
+    "software-tester-automation": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/software-tester-automation/SKILL.md",
+      "computedHash": "4975ddcc126f349edcf5eabc805d289723cefe1e3cd5e1a28afcbd562510466e"
+    },
+    "software-tester-design": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/software-tester-design/SKILL.md",
+      "computedHash": "e576f8e56f16592fcb8b79057fa612d63e2e9c4dc79a6c4884cbdc4ed429bcbf"
+    },
+    "software-tester-execution": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/software-tester-execution/SKILL.md",
+      "computedHash": "83014ca6d732205a32b1a24c43f4b857c62362d06b6b8ee704092ca51be7e1d1"
+    },
+    "solution-architecture": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/solution-architecture/SKILL.md",
+      "computedHash": "c0d4460218e2e576411a1384b235b6cd78f9c8c47a3fc11e98129b9de20d5777"
+    },
+    "solution-planner": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/solution-planner/SKILL.md",
+      "computedHash": "d92d2a86fd692d33eb43bc3748895d7cf747e594fcc3fdb98b29a191571cc57b"
+    },
+    "web-developer": {
+      "source": "Thammasok/memoomemee",
+      "sourceType": "github",
+      "skillPath": "plugins/mmmm/skills/web-developer/SKILL.md",
+      "computedHash": "0274be7ca7793818eff79f7a916e9fefa116e911e0977b07f37f64018005e64b"
+    }
+  }
+}
